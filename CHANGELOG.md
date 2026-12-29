@@ -10,6 +10,10 @@ Releases before 0.9.4 are listed on the
 
 ## [Unreleased]
 
+### Added
+
+- Support for Python 3.15.
+
 ### Changed
 
 - The version bump moves the Unreleased entries of this changelog into a section for
