@@ -13,7 +13,7 @@ uv run pytest tests/ --cov          # tests with coverage
 uv build                            # wheel and sdist
 ```
 
-CI runs actionlint, zizmor, ruff, mypy, the tests on Python 3.11 to 3.14 and SonarCloud for
+CI runs actionlint, zizmor, ruff, mypy, the tests on Python 3.11 to 3.15 and SonarCloud for
 every pull request.
 
 ## Pull requests
